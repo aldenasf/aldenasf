@@ -40,4 +40,9 @@ Exploring hardware networking, game modding, and automation.
     <a href="https://github.com/vn7n24fzkq/github-profile-summary-cards"><img src="https://github-profile-summary-cards-nine-ashy.vercel.app/api/cards/stats?username=aldenasf&theme=github_dark&animation=stagger&helloworld=1" width="348" /></a>
     <a href="https://github.com/vn7n24fzkq/github-profile-summary-cards"><img src="https://github-profile-summary-cards-nine-ashy.vercel.app/api/cards/repos-per-language?username=aldenasf&theme=github_dark&animation=stagger&helloworld=1" width="348" /></a>
   </div>
+  <br>
+  <div align="center">
+    <p>Profile Visits</p>
+    <img src="https://count.getloli.com/@aldenasf?theme=rule34&padding=7&offset=0&align=center&scale=1.25&pixelated=1&darkmode=auto">
+  </div>
 </p>
