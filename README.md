@@ -42,7 +42,9 @@ Exploring hardware networking, game modding, and automation.
   </div>
   <br>
   <div align="center">
-    <p>Profile Visits</p>
     <img src="https://count.getloli.com/@aldenasf?theme=rule34&padding=7&offset=0&align=center&scale=1.25&pixelated=1&darkmode=0">
+  </div>
+  <div align="center">
+    <sub>Profile Visits</sub>
   </div>
 </p>
