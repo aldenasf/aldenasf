@@ -15,7 +15,7 @@ Exploring hardware networking, game modding, and automation.
 
 <a href="https://www.php.net/" target="_blank"><img src="https://svgl.app/library/php_dark.svg" alt="PHP" width="40" height="40"/></a>
 <a href="https://laravel.com/" target="_blank"><img src="https://svgl.app/library/laravel.svg" alt="Laravel" width="40" height="40"/></a>
-<a href="https://www.postgresql.org/" target="_blank"><img src="https://svgl.app/library/postgresql.svg" alt="PostgreSQL" width="40" height="40"/></a>
+<a href="https://nextjs.org/" target="_blank"><img src="https://svgl.app/library/nextjs_icon_dark.svg" alt="Next.js" width="40" height="40"/></a>
 
 ### 🛠️ Languages and Tools
 
@@ -28,6 +28,7 @@ Exploring hardware networking, game modding, and automation.
 <a href="https://es.wikipedia.org/wiki/CSS" target="_blank"><img src="https://svgl.app/library/css.svg" alt="CSS" width="40" height="40"/></a>
 <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"><img src="https://svgl.app/library/javascript.svg" alt="JavaScript" width="40" height="40"/></a>
 <a href="https://elysiajs.com/" target="_blank"><img src="https://svgl.app/library/elysiajs.svg" alt="ElysiaJS" width="40" height="40"/></a>
+<a href="https://www.postgresql.org/" target="_blank"><img src="https://svgl.app/library/postgresql.svg" alt="PostgreSQL" width="40" height="40"/></a>
 <a href="https://astro.build/" target="_blank"><img src="https://svgl.app/library/astro-icon-dark.svg" alt="Astro" width="40" height="40"/></a>
 <a href="https://tailwindcss.com/" target="_blank"><img src="https://svgl.app/library/tailwindcss.svg" alt="Tailwind CSS" width="40" height="40"/></a>
 <a href="https://discord.js.org/" target="_blank"><img src="https://svgl.app/library/djs.svg" alt="Discord.JS" width="40" height="40"/></a>
