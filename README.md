@@ -20,14 +20,16 @@ Exploring hardware networking, game modding, and automation.
 ### 🛠️ Languages and Tools
 
 <a href="https://nodejs.org/" target="_blank"><img src="https://svgl.app/library/nodejs.svg" alt="Node.js" width="40" height="40"/></a>
+<a href="https://pnpm.io/" target="_blank"><img src="https://svgl.app/library/pnpm.svg" alt="Pnpm" width="40" height="40"/></a>
+<a href="https://bun.com/" target="_blank"><img src="https://svgl.app/library/bun.svg" alt="Pnpm" width="40" height="40"/></a>
 <a href="https://www.python.org/" target="_blank"><img src="https://svgl.app/library/python.svg" alt="Python" width="40" height="40"/></a>
 <a href="https://www.typescriptlang.org/" target="_blank"><img src="https://svgl.app/library/typescript.svg" alt="TypeScript" width="40" height="40"/></a>
 <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank"><img src="https://svgl.app/library/html5.svg" alt="HTML5" width="40" height="40"/></a>
 <a href="https://es.wikipedia.org/wiki/CSS" target="_blank"><img src="https://svgl.app/library/css.svg" alt="CSS" width="40" height="40"/></a>
 <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"><img src="https://svgl.app/library/javascript.svg" alt="JavaScript" width="40" height="40"/></a>
+<a href="https://elysiajs.com/" target="_blank"><img src="https://svgl.app/library/elysiajs.svg" alt="ElysiaJS" width="40" height="40"/></a>
 <a href="https://astro.build/" target="_blank"><img src="https://svgl.app/library/astro-icon-dark.svg" alt="Astro" width="40" height="40"/></a>
 <a href="https://tailwindcss.com/" target="_blank"><img src="https://svgl.app/library/tailwindcss.svg" alt="Tailwind CSS" width="40" height="40"/></a>
-<a href="https://pnpm.io/" target="_blank"><img src="https://svgl.app/library/pnpm.svg" alt="Pnpm" width="40" height="40"/></a>
 <a href="https://discord.js.org/" target="_blank"><img src="https://svgl.app/library/djs.svg" alt="Discord.JS" width="40" height="40"/></a>
 
 ### 📊 Statistics
